@@ -50,12 +50,3 @@ src/simulation/dataset_lvl5/
 # VS Code
 # =========================
 .vscode/
-
-# =========================
-# OS files
-# =========================
-.DS_Store
-Thumbs.db
-output/
-*.json
-*.csv
